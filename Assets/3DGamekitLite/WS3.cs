@@ -21,7 +21,7 @@ public class WS3 : MonoBehaviour
         //myNumber += 12;
         //AddNumberToTotal(1);
 
-        Debug.Log(myNumber);
+        //Debug.Log(myNumber);
     }
 
     private int AddNumberToTotal(int numberToAdd)
