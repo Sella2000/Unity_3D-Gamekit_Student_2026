@@ -1,4 +1,6 @@
 using UnityEngine;
+using FMOD.Studio;
+using FMODUnity;
 
 public class WS3 : MonoBehaviour
 {
@@ -16,13 +18,20 @@ public class WS3 : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        AddNumberToTotal(1);
-    }
+        myNumber += 12;
+        //AddNumberToTotal(1);
 
-    private void AddNumberToTotal(int numberToAdd)
-    {
-        myNumber += numberToAdd;
         Debug.Log(myNumber);
     }
-    
+
+    private int AddNumberToTotal(int numberToAdd)
+    {
+        return (numberToAdd + myNumber);
+    }
+
+    private PLAYBACK_STATE GetPlaybackState(EventInstance ourEvent)
+    {
+        ourEvent.getPlaybackState(out PLAYBACK_STATE state);
+        return state;
+    }
 }
