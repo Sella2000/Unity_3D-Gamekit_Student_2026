@@ -18,7 +18,7 @@ public class WS3 : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        myNumber += 12;
+        //myNumber += 12;
         //AddNumberToTotal(1);
 
         Debug.Log(myNumber);
@@ -33,5 +33,10 @@ public class WS3 : MonoBehaviour
     {
         ourEvent.getPlaybackState(out PLAYBACK_STATE state);
         return state;
+    }
+
+    public void PrintDebugMessage(string message)
+    {
+        Debug.Log(message);
     }
 }
