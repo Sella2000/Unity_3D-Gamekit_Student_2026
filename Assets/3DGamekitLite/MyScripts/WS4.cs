@@ -11,7 +11,7 @@ public class WS4 : MonoBehaviour
     
     public int nummer;
     
-    Dictionary<string, VCA> vcaDictionary = new Dictionary<string, VCA>();
+    Dictionary<string, VCA> vcaDictionary = new Dictionary<string, VCA>(); 
     
     private VCA vcaVariable;
      
@@ -33,7 +33,7 @@ public class WS4 : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        vcaVariable = RuntimeManager.GetVCA(path: "vca:/Music"); //<---(link to fmod goes here)
+        vcaVariable = RuntimeManager.GetVCA( "vca:/Music"); //<---(link to fmod goes here)
         vcaDictionary.Add("Master", vcaVariable);
 
         eventInstance = RuntimeManager.CreateInstance(eventRef);
@@ -54,4 +54,6 @@ public class WS4 : MonoBehaviour
             vcaDictionary.Remove(key: "Master");
         }
     }
+    
+    
 }

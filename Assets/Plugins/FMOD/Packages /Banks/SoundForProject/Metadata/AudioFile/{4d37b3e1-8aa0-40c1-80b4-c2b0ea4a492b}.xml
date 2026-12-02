@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{4d37b3e1-8aa0-40c1-80b4-c2b0ea4a492b}">
+		<property name="assetPath">
+			<value>PlanetMusicZone123.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>7.3846258503401359</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{2146bac2-0b4f-4ee4-a7f9-d4ab99564787}</destination>
+		</relationship>
+	</object>
+</objects>
